@@ -1,3 +1,3 @@
 ***
 
-© Copyright **Qiskrypt**, 2021, All rights reserved
+© _Copyright_ **Qiskrypt**, 2021, _all rights reserved_.
